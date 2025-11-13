@@ -1,0 +1,93 @@
+/* ---------- INPUT FIELDS ---------- */
+.input-field {
+  @apply w-full p-2.5 rounded-lg border focus:outline-none transition;
+  background-color: #f4f8ff; /* soft pastel blue */
+  border-color: #d3e3fa;
+  color: #333;
+}
+
+.input-field:focus {
+  border-color: #9dc0f6;
+  box-shadow: 0 0 0 3px rgba(157, 192, 246, 0.3);
+}
+
+/* ---------- BUTTONS ---------- */
+.btn-primary {
+  background-color: #a3c9f9; /* pastel blue */
+  color: #0f172a;
+  @apply px-4 py-2 rounded-lg font-semibold transition-all;
+}
+.btn-primary:hover { background-color: #8fc0fa; }
+
+.btn-success {
+  background-color: #a9e4c0; /* mint green */
+  color: #0f172a;
+  @apply px-4 py-2 rounded-lg font-semibold transition-all;
+}
+.btn-success:hover { background-color: #94dbae; }
+
+.btn-warning {
+  background-color: #fce9b7; /* pastel yellow */
+  color: #553c0d;
+  @apply px-4 py-2 rounded-lg font-semibold transition-all;
+}
+.btn-warning:hover { background-color: #f9db8a; }
+
+/* ---------- OUTPUT CONTAINERS ---------- */
+#translationsContainer, #searchResult {
+  background-color: #fafcff;
+  border: 1px solid #e3e8f0;
+  border-radius: 0.75rem;
+  padding: 1.25rem;
+  margin-top: 1.25rem;
+  @apply transition-all duration-300;
+}
+
+#translationsContainer:hover, #searchResult:hover {
+  box-shadow: 0 2px 8px rgba(160, 170, 190, 0.15);
+}
+
+/* Section titles */
+#translationsContainer h3, #searchResult h3 {
+  @apply font-semibold mb-3;
+}
+
+#translationsContainer h3 {
+  color: #2563eb;
+  border-bottom: 2px solid #a3c9f9;
+  padding-bottom: 4px;
+}
+
+#searchResult h3 {
+  color: #16a34a;
+  border-bottom: 2px solid #a9e4c0;
+  padding-bottom: 4px;
+}
+
+/* ---------- FADE IN ---------- */
+.fade-in {
+  animation: fadeIn 0.5s ease-in-out;
+}
+
+@keyframes fadeIn {
+  from { opacity: 0; transform: translateY(8px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+/* ---------- MISC ---------- */
+.tab-section {
+  transition: opacity 0.3s ease, transform 0.3s ease;
+}
+
+.tab-section.hidden {
+  opacity: 0;
+  transform: translateY(10px);
+}
+
+label {
+  @apply text-gray-700;
+}
+
+
+
+

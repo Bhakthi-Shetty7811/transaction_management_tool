@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>{{ title or "TMT" }}</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link rel="stylesheet" href="/static/css/style.css">
+</head>
+<body class="bg-gray-50 text-gray-800 font-sans min-h-screen flex flex-col">
+
+  <!-- NAVBAR -->
+  <nav class="bg-white border-b border-gray-200 shadow-sm px-8 py-4 flex justify-between items-center sticky top-0 z-10 transition-all duration-300">
+    <div class="flex items-center gap-2">
+      <img src="/static/assets/globe.svg" class="w-7 h-7 opacity-80 hover:opacity-100 transition" />
+      <h1 class="text-2xl font-semibold tracking-tight text-blue-600">Translation Management Tool</h1>
+    </div>
+    <span class="text-sm text-gray-500 font-medium">TMT</span>
+  </nav>
+
+  <main class="flex-grow p-8 fade-in">
+    {% block content %}{% endblock %}
+  </main>
+
+  <footer class="text-center py-4 text-sm text-gray-400 border-t mt-10">
+    © {{ now().year if now else "2025" }} TMT. All rights reserved.
+  </footer>
+
+</body>
+</html>
